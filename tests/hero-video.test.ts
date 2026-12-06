@@ -11,17 +11,17 @@ describe('REGRESSÃO A2: hero video pausável', () => {
     expect(heroVideo).not.toMatch(/\bautoplay\b/)
   })
 
-  it('tem botão de pausar/retomar acessível por teclado com aria-label', () => {
+  it('tem botão de reprodução acessível por teclado', () => {
     const btn = html.match(/<button[^>]*id="hero-video-toggle"[^>]*>/i)?.[0] ?? ''
     expect(btn, 'botão hero-video-toggle ausente').not.toBe('')
-    expect(btn).toMatch(/aria-label=/)
-    expect(btn).toMatch(/aria-pressed=/)
+    expect(btn).toMatch(/aria-label="Reproduzir vídeo"/)
   })
 
-  it('o script inline liga o botão ao vídeo e respeita prefers-reduced-motion', () => {
+  it('só solicita a mídia do hero quando o usuário aciona a reprodução', () => {
     const script = (html.match(/<script>([\s\S]*?)<\/script>/g) ?? []).join('')
+    expect(heroVideo).toMatch(/preload="none"/)
     expect(script).toMatch(/getElementById\('hero-video'\)/)
-    expect(script).toMatch(/prefers-reduced-motion/)
-    expect(script).toMatch(/setHeroPaused\(reduced\)/)
+    expect(script).toMatch(/heroToggle\.addEventListener\('click',[\s\S]*?heroVideo\.play\(\)/)
+    expect(script.match(/heroVideo\.play\(\)/g)).toHaveLength(1)
   })
 })

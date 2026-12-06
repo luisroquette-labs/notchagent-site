@@ -10,8 +10,9 @@
 <link rel="alternate" hreflang="en" href="https://notchagent.app/producthunt">
 <link rel="alternate" hreflang="x-default" href="https://notchagent.app/producthunt">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="NotchAgent">
 <meta property="og:title" content="NotchAgent — Claude Code &amp; Codex Usage Tracker for Mac">
-<meta property="og:description" content="Percent left in the 5-hour and weekly windows, a burn projection, and alerts that escalate at 25/15/10/5%. Native Swift. Local-first. No account. No telemetry.">
+<meta property="og:description" content="See the percentage remaining, reset times, and low-quota alerts for the windows Claude Code and Codex report. Free and open source for macOS.">
 <meta property="og:url" content="https://notchagent.app/producthunt">
 <meta property="og:image" content="https://notchagent.app/img/notch-compact.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -33,6 +34,11 @@
   "operatingSystem": "macOS 14+",
   "applicationCategory": "DeveloperApplication",
   "url": "https://notchagent.app/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rocket Labs",
+    "url": "https://github.com/luisroquette-labs"
+  },
   "sameAs": ["https://github.com/luisroquette-labs/notchagent", "https://apps.apple.com/us/app/notchagent/id6817046228"],
   "downloadUrl": "https://apps.apple.com/us/app/notchagent/id6817046228",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
@@ -66,12 +72,12 @@
     <div class="wrap">
       <p class="eyebrow">Claude Code and Codex</p>
       <h1>Track Claude Code and Codex usage limits in your MacBook notch</h1>
-      <p class="sub">Percent left in the 5-hour and weekly windows, a burn projection (“runs out 16:40”), and alerts that escalate at 25, 15, 10, and 5%. Native Swift. Local-first. No account. No telemetry.</p>
+      <p class="sub">See what is left, when the quota resets, and how long it may last. NotchAgent tracks the windows each provider reports and alerts you at 25, 15, 10, and 5% remaining.</p>
       <div class="ctas">
         <a class="cta primary" href="https://apps.apple.com/us/app/notchagent/id6817046228">Download on the Mac App Store</a>
         <a class="cta ghost" href="https://github.com/luisroquette-labs/notchagent/releases/download/v3.7.1/NotchAgent-3.7.1.dmg">Download the 3.7.1 DMG</a>
       </div>
-      <pre class="brew"><code>brew install --cask --no-quarantine luisroquette-labs/tap/notchagent</code></pre>
+      <pre class="brew"><code>brew install --cask luisroquette-labs/tap/notchagent</code></pre>
       <p class="affiliate">Homebrew 3.7.1. On some Homebrew versions, run <code>brew trust --cask luisroquette-labs/tap/notchagent</code> first.</p>
       <div class="specstrip" aria-label="Quick facts">
         <span>Free</span><span>macOS 14+</span><span>Swift 6</span><span>Local-first</span><span>No account</span>
@@ -88,7 +94,7 @@
         <p class="lede">Claude on the left wing, Codex on the right. The percent left is colored by state, and the micro-gauge drains like a fuel tank. Hover to expand. Click to pin. Side-scroll the trackpad to change pages. Esc closes.</p>
       </div>
       <div class="gif-frame">
-        <img src="../img/notch-compact.png" alt="Compact notch bar: Claude on the left wing, Codex on the right, each with percent left" width="1200" height="80">
+        <img src="../img/notch-compact.png" alt="Compact notch bar: Claude on the left wing, Codex on the right, each with percent left" width="1038" height="78">
       </div>
     </div>
   </section>
@@ -101,26 +107,26 @@
         <div class="pillar">
           <p class="page">Now</p>
           <h3>What is left</h3>
-          <p>Per-provider cards with a fixed layout: the 5-hour window always above the weekly window. Percent, segmented gauge, reset time, and a live countdown.</p>
-          <img src="../img/notch-panel.gif" alt="The notch panel expanding over the menu bar" loading="lazy">
+          <p>See the percentage remaining and a reset countdown for each available window. When both are reported, the five-hour window appears above the weekly window.</p>
+          <img src="/img/now-cards.png" alt="Expanded NotchAgent panel showing remaining quota and reset times" loading="lazy" width="900" height="738" decoding="async">
         </div>
         <div class="pillar">
           <p class="page">Burn</p>
           <h3>Will it last?</h3>
           <p>Actual usage plus a dotted projection at the current pace, with a verdict such as “runs out 16:40”. An exhausted window says nothing can burn. It never claims you are safe until reset.</p>
-          <img src="../img/burn-5h-exhausted.png" alt="Burn page with an exhausted 5-hour window" loading="lazy">
+          <img src="../img/burn-5h-exhausted.png" alt="Burn page with an exhausted 5-hour window" loading="lazy" width="900" height="724" decoding="async">
         </div>
         <div class="pillar">
           <p class="page">Rhythm</p>
           <h3>When you burn</h3>
           <p>Twenty-four bars by local hour, today or the last 7 days, with the current hour highlighted.</p>
-          <img src="../img/rhythm.png" alt="Rhythm page with hourly bars" loading="lazy">
+          <img src="../img/rhythm.png" alt="Rhythm page with hourly bars" loading="lazy" width="900" height="726" decoding="async">
         </div>
         <div class="pillar">
           <p class="page">Models</p>
           <h3>Which model is healthy</h3>
           <p>Claude family and OpenAI models, with a live probe and per-model usage read from your own transcripts.</p>
-          <img src="../img/claude-models.png" alt="Models page with a live probe status" loading="lazy">
+          <img src="../img/claude-models.png" alt="Models page with a live probe status" loading="lazy" width="900" height="725" decoding="async">
         </div>
       </div>
     </div>
@@ -136,7 +142,7 @@
         <div class="step"><p class="n">On device</p><h3>The source of the number</h3><p>Claude percentages come from Anthropic’s rate-limit headers. Codex percentages come from OpenAI’s authenticated local app server. Missing windows are not invented.</p></div>
       </div>
       <div class="video-frame">
-        <img src="../img/alert-almost-empty.png" alt="Low-fuel alert: 4 percent left on the 5-hour window, almost empty" loading="lazy">
+        <img src="../img/alert-almost-empty.png" alt="Low-fuel alert: 4 percent left on the 5-hour window, almost empty" loading="lazy" width="1318" height="837" decoding="async">
       </div>
     </div>
   </section>
@@ -164,7 +170,7 @@
           <h3>Cask 3.7.1</h3>
           <p>The tap serves 3.7.1. On some Homebrew versions, trust the cask before installing.</p>
           <pre class="mono">brew trust --cask luisroquette-labs/tap/notchagent
-brew install --cask --no-quarantine luisroquette-labs/tap/notchagent</pre>
+brew install --cask luisroquette-labs/tap/notchagent</pre>
         </div>
         <div class="dl">
           <p class="page">Source</p>
@@ -185,7 +191,8 @@ brew install --cask --no-quarantine luisroquette-labs/tap/notchagent</pre>
       <ul>
         <li><b>No account.</b> Nothing to sign up for, and no contact form in front of the download.</li>
         <li><b>No telemetry.</b> The app does not phone home with usage, crashes, or a device id.</li>
-        <li><b>Official quota reads.</b> Codex uses the local app server you already authenticated. The optional Claude probe is one token to Anthropic and can be turned off.</li>
+        <li><b>Mac App Store edition.</b> The Codex monitor reads local session records. The Claude Code monitor reads the quota file produced by its status line after a response.</li>
+        <li><b>Direct edition.</b> It can also use the authenticated local Codex app server. An optional Anthropic quota check can consume one token and is available in the direct edition.</li>
         <li><b>Open source.</b> MIT licensed. Read the code before you run it.</li>
       </ul>
     </div>
@@ -206,11 +213,11 @@ brew install --cask --no-quarantine luisroquette-labs/tap/notchagent</pre>
       </details>
       <details>
         <summary>Does it send telemetry?</summary>
-        <p>No. There is no analytics endpoint in the app. The only optional network call that spends a token is the Claude quota probe, and Settings can disable it.</p>
+        <p>The app sends no telemetry to Rocket Labs. When you enable an online feature, the app may contact its service directly. The paid Anthropic quota check is available only in the direct edition. <a href="/privacy" hreflang="pt-BR">App privacy policy (Portuguese)</a></p>
       </details>
       <details>
         <summary>Are you affiliated with Anthropic or OpenAI?</summary>
-        <p>No. NotchAgent is not affiliated with, endorsed by, or sponsored by Anthropic or OpenAI. Claude, Claude Code, and Codex are their products. NotchAgent only reads the local signals those tools already write.</p>
+        <p>NotchAgent is an independent Rocket Labs app. Claude Code and Codex are products of Anthropic and OpenAI, respectively.</p>
       </details>
       <details>
         <summary>What Mac do I need?</summary>
@@ -248,7 +255,8 @@ brew install --cask --no-quarantine luisroquette-labs/tap/notchagent</pre>
       <a href="https://github.com/luisroquette-labs/notchagent">GitHub</a>
       <a href="https://github.com/luisroquette-labs/notchagent/releases/download/v3.7.1/NotchAgent-3.7.1.dmg">DMG 3.7.1</a>
       <a href="https://apps.apple.com/us/app/notchagent/id6817046228">Mac App Store</a>
-      <a href="https://notchagent.app/privacy">Privacy</a>
+      <a href="/privacy" hreflang="pt-BR">Privacy (Portuguese)</a>
+      <a href="/support" hreflang="pt-BR">Support (Portuguese)</a>
       <a href="/" lang="pt-BR" hreflang="pt-BR">Português</a>
     </nav>
   </div>

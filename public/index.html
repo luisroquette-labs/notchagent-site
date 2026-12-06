@@ -3,14 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NotchAgent — O medidor de cota dos seus agentes de IA</title>
-<meta name="description" content="Quanto da sua cota do Claude Code e do Codex ainda resta, direto no notch do seu Mac. Nativo em Swift, local-first, sem telemetria. Grátis e open source.">
+<title>NotchAgent — Monitor de cota do Claude Code e Codex no Mac</title>
+<meta name="description" content="Veja quanto resta dos limites do Claude Code e do Codex, quando a cota renova e receba alertas no notch do Mac. Grátis e de código aberto.">
 <link rel="canonical" href="https://notchagent.app/">
+<link rel="alternate" hreflang="pt-BR" href="https://notchagent.app/">
+<link rel="alternate" hreflang="en" href="https://notchagent.app/producthunt">
+<link rel="alternate" hreflang="x-default" href="https://notchagent.app/producthunt">
 <link rel="icon" href="/favicon.ico?v=2" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-<meta property="og:title" content="NotchAgent — O medidor de cota dos seus agentes de IA">
+<meta property="og:title" content="NotchAgent — Monitor de cota do Claude Code e Codex no Mac">
 <meta property="og:description" content="Quanto da minha cota ainda resta? Respondido de relance, no notch do seu Mac.">
 <meta property="og:url" content="https://notchagent.app/">
 <meta property="og:image" content="https://notchagent.app/img/hero-poster.jpg">
@@ -23,11 +26,13 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "@id": "https://notchagent.app/#app",
   "name": "NotchAgent",
   "description": "Monitor de cota para Claude Code e Codex, no notch do Mac. Nativo em Swift, local-first, sem telemetria. Grátis e open source.",
   "operatingSystem": "macOS 14+",
   "applicationCategory": "DeveloperApplication",
   "url": "https://notchagent.app/",
+  "sameAs": ["https://github.com/luisroquette-labs/notchagent", "https://apps.apple.com/br/app/notchagent/id6817046228"],
   "downloadUrl": "https://apps.apple.com/br/app/notchagent/id6817046228",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
 }
@@ -76,8 +81,8 @@ gtag('config', 'G-VBME8D3TJP');
     <div class="veil" aria-hidden="true"></div>
     <div class="copy">
       <p class="eyebrow">Monitor de cota para Claude Code e Codex</p>
-      <h1>O medidor de cota dos seus agentes de IA. <em>Exatamente onde você olha.</em></h1>
-      <p class="sub">Para quem confere a cota pelo terminal: o que resta da janela, em tempo real, no notch do seu Mac.</p>
+      <h1>Veja a cota do Claude Code e do Codex <em>no notch do Mac.</em></h1>
+      <p class="sub">Confira o percentual restante, quando o limite renova e receba alertas antes de esgotar a cota.</p>
       <div class="ctas">
         <button type="button" class="appstore-cta" data-gate data-dest="https://apps.apple.com/br/app/notchagent/id6817046228?mt=12" aria-label="Baixar o NotchAgent na Mac App Store (abre o formulário rápido primeiro)">
           <svg class="appstore-badge" viewBox="0 0 184 52" role="img" aria-label="Baixar na Mac App Store"><use href="#appstore-badge-sym"></use></svg>
@@ -260,6 +265,7 @@ gtag('config', 'G-VBME8D3TJP');
         <tr><th>Distribuição</th><td>Mac App Store · revisado e aprovado pela Apple</td></tr>
         <tr><th>Preço</th><td>Grátis · código aberto</td></tr>
       </table>
+      <p><a href="/guia/limites-claude-code-codex-mac">Como consultar os limites do Claude Code e do Codex no Mac</a></p>
       <div class="ctas mid">
         <button type="button" class="appstore-cta" data-gate data-dest="https://apps.apple.com/br/app/notchagent/id6817046228?mt=12" aria-label="Baixar o NotchAgent na Mac App Store (abre o formulário rápido primeiro)">
           <svg class="appstore-badge" viewBox="0 0 184 52" role="img" aria-label="Baixar na Mac App Store"><use href="#appstore-badge-sym"></use></svg>
@@ -302,6 +308,7 @@ gtag('config', 'G-VBME8D3TJP');
       <button type="button" class="footer-link" data-gate data-dest="https://cfgauss.com.br/t/notchagent-releases">Releases</button>
       <a href="/privacy">Privacidade</a>
       <a href="/support">Suporte</a>
+      <a href="/producthunt" lang="en" hreflang="en">English</a>
     </nav>
   </div>
 </footer>

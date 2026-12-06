@@ -18,6 +18,14 @@ body{background:var(--ink);color:var(--text);font-family:var(--font-body);font-s
 img,video{max-width:100%;display:block}
 a{color:var(--lilac)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.quota-guide{max-width:760px;padding-top:clamp(40px,8vw,84px);padding-bottom:clamp(40px,8vw,84px)}
+.quota-guide h1,.quota-guide h2{font-family:var(--font-display);line-height:1.15}
+.quota-guide h1{font-size:clamp(32px,6vw,54px);margin-bottom:24px}
+.quota-guide h2{font-size:clamp(22px,4vw,32px);margin:36px 0 14px}
+.quota-guide p,.quota-guide dd{margin:0 0 18px;color:var(--muted)}
+.quota-guide dt{font-weight:700;margin:20px 0 5px}
+.quota-guide img{display:block;max-width:100%;height:auto;margin:24px 0}
+.quota-guide code{color:var(--text);font-family:var(--font-mono)}
 
 .fuel{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px;background:rgba(26,21,36,.88);border:1px solid var(--line);border-radius:8px;padding:8px 12px;backdrop-filter:blur(6px)}
 .fuel .fuel-label{font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}

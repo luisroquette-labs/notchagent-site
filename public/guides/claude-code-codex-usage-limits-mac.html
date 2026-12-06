@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Check Claude Code and Codex Usage Limits on Mac</title>
+<meta name="description" content="Check how much Claude Code and Codex quota you have left, find when each limit resets, and monitor both during a long coding session on macOS.">
+<link rel="canonical" href="https://notchagent.app/guides/claude-code-codex-usage-limits-mac">
+<link rel="alternate" hreflang="en" href="https://notchagent.app/guides/claude-code-codex-usage-limits-mac">
+<link rel="alternate" hreflang="pt-BR" href="https://notchagent.app/guia/limites-claude-code-codex-mac">
+<link rel="alternate" hreflang="x-default" href="https://notchagent.app/guides/claude-code-codex-usage-limits-mac">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Check Claude Code and Codex Usage Limits on Mac">
+<meta property="og:description" content="Find your remaining quota and reset times in each CLI or monitor both in your MacBook notch.">
+<meta property="og:url" content="https://notchagent.app/guides/claude-code-codex-usage-limits-mac">
+<meta property="og:image" content="https://notchagent.app/img/notch-compact.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <nav class="wrap" aria-label="Guide navigation">
+    <a class="brand" href="/producthunt">NotchAgent</a>
+    <a href="/guia/limites-claude-code-codex-mac" lang="pt-BR" hreflang="pt-BR">Português</a>
+  </nav>
+</header>
+<main class="wrap quota-guide">
+  <article>
+    <h1>How to check Claude Code and Codex usage limits on a Mac</h1>
+    <p>For a quick check, type <code>/usage</code> inside Claude Code or <code>/status</code> inside the interactive Codex CLI. To keep both quotas visible while you work, NotchAgent shows the percentage remaining and the reset time in your MacBook notch.</p>
+
+    <h2>Check each tool’s quota in the terminal</h2>
+    <dl>
+      <dt>Claude Code</dt>
+      <dd>Start <code>claude</code> and enter <code>/usage</code> at the prompt. Read the usage for each window your plan reports, such as the session and weekly limits. <a href="https://support.claude.com/en/articles/14553413-claude-code-cheatsheet">Claude Code command reference</a></dd>
+      <dt>OpenAI Codex</dt>
+      <dd>Start <code>codex</code> and enter <code>/status</code> at the prompt. Look for your reported rate limits and reset times. With a ChatGPT account, you can also check the <a href="https://chatgpt.com/codex/settings/usage">Codex usage dashboard</a>.</dd>
+    </dl>
+
+    <h2>Keep both limits visible while you work</h2>
+    <p>NotchAgent is a free, open-source macOS app. Its compact view puts Claude Code on the left and Codex on the right. Expand it to see the reset countdown for each available window. Low-quota alerts help you decide whether to start a long run or wait for the reset.</p>
+    <img src="/img/notch-compact.png" alt="NotchAgent showing the Claude Code and Codex quota gauges on either side of the MacBook notch." loading="lazy">
+    <p>It runs on Apple silicon with macOS 14 or later. On displays without a notch, the gauge appears as a floating pill.</p>
+    <p><a class="cta primary" href="/producthunt">See NotchAgent and installation options</a></p>
+
+    <h2>Which limit should you check before a long run?</h2>
+    <p>Check the time and percentage for each available window. A weekly limit can run out before a session limit. Subscription quota, the conversation’s context window, and API billing measure different things. If a window doesn’t appear, check the limits your provider reports for your plan.</p>
+  </article>
+</main>
+<footer>
+  <div class="wrap"><span>Published by NotchAgent. Independent of Anthropic and OpenAI.</span></div>
+</footer>
+</body>
+</html>

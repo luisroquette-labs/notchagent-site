@@ -202,6 +202,7 @@ footer nav button.footer-link:hover{color:var(--text)}
 .hero.ph h1{font-family:var(--font-display);font-weight:700;font-size:clamp(34px,6vw,60px);line-height:1.05;letter-spacing:-.01em;margin-bottom:16px}
 .hero.ph .sub{color:var(--muted);font-size:clamp(16px,2vw,19px);max-width:680px;margin:0 0 28px}
 .brew{font-family:var(--font-mono);font-size:13px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;overflow-x:auto;margin-top:18px}
+.dl pre{overflow-x:auto}
 .faq details{border-top:1px solid var(--line);padding:16px 0}
 .faq details:last-child{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;font-family:var(--font-display);font-size:18px;font-weight:700}

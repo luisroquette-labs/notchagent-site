@@ -7,21 +7,18 @@
   var lastTrigger = null
 
   function abrirGate(dest, trigger) {
+    if (!gate || gate.open) return
     pendingDest = dest
     lastTrigger = trigger || null
     if (gateIframe && !gateIframe.src && gateIframe.dataset.src) {
       gateIframe.src = gateIframe.dataset.src
     }
-    if (gate) {
-      gate.hidden = false
-      var x = gate.querySelector('.gate-x')
-      if (x) x.focus()
-    }
+    gate.showModal()
   }
 
   function fecharGate() {
-    if (gate) gate.hidden = true
     pendingDest = null
+    if (gate && gate.open) gate.close()
     if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus()
     lastTrigger = null
   }
@@ -38,9 +35,15 @@
   for (var j = 0; j < fechadores.length; j++) {
     fechadores[j].addEventListener('click', fecharGate)
   }
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && gate && !gate.hidden) fecharGate()
-  })
+  if (gate) {
+    gate.addEventListener('cancel', function (e) {
+      e.preventDefault()
+      fecharGate()
+    })
+    gate.addEventListener('click', function (e) {
+      if (e.target === gate) fecharGate()
+    })
+  }
 
   window.addEventListener('message', function (e) {
     if (e.origin !== FORM_ORIGIN) return

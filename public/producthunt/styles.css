@@ -157,7 +157,7 @@ button.cta{background:none;border:none;font:inherit}
 
 footer{padding:48px 0 80px;color:var(--dim);font-size:13px}
 footer .wrap{display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-footer nav{display:flex;gap:20px}
+footer nav{display:flex;flex-wrap:wrap;gap:12px 20px}
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--text)}
 footer nav button.footer-link{color:var(--muted);text-decoration:none;background:none;border:none;padding:0;font:inherit;cursor:pointer}
@@ -181,7 +181,7 @@ footer nav button.footer-link:hover{color:var(--text)}
 @media (max-width:820px){
   section{padding:64px 0}
   .problema .split{grid-template-columns:1fr}
-  .pillar-grid,.steps,.dl-grid,.dl-grid.two,.priv ul,.film-grid{grid-template-columns:1fr}
+  .pillar-grid,.steps,.dl-grid,.dl-grid.two,.priv ul,.film-grid{grid-template-columns:minmax(0,1fr)}
   .store{gap:24px}
   .hero .copy{padding-bottom:36px}
   .fuel{right:12px;bottom:12px}

@@ -3,5 +3,6 @@
   "functions": {
     "api/**/*.ts": { "maxDuration": 10 }
   },
-  "cleanUrls": true
+  "cleanUrls": true,
+  "trailingSlash": false
 }

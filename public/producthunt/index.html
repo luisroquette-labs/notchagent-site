@@ -3,16 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NotchAgent — Fuel gauge for Claude Code and Codex, in your Mac's notch</title>
-<meta name="description" content="NotchAgent turns the MacBook notch into a fuel gauge for Claude Code and Codex: percent left, a burn projection, and alerts at 25/15/10/5%. Local-first, no account, no telemetry. Free on the Mac App Store, Homebrew, and GitHub.">
+<title>NotchAgent — Claude Code &amp; Codex Usage Tracker for Mac</title>
+<meta name="description" content="Track your remaining Claude Code and Codex limits, reset times, and low-quota alerts in your MacBook notch. Free, open source, and local-first.">
 <link rel="canonical" href="https://notchagent.app/producthunt">
+<link rel="alternate" hreflang="pt-BR" href="https://notchagent.app/">
+<link rel="alternate" hreflang="en" href="https://notchagent.app/producthunt">
+<link rel="alternate" hreflang="x-default" href="https://notchagent.app/producthunt">
 <meta property="og:type" content="website">
-<meta property="og:title" content="NotchAgent — Fuel gauge for Claude Code and Codex, in your Mac's notch">
+<meta property="og:title" content="NotchAgent — Claude Code &amp; Codex Usage Tracker for Mac">
 <meta property="og:description" content="Percent left in the 5-hour and weekly windows, a burn projection, and alerts that escalate at 25/15/10/5%. Native Swift. Local-first. No account. No telemetry.">
 <meta property="og:url" content="https://notchagent.app/producthunt">
 <meta property="og:image" content="https://notchagent.app/img/notch-compact.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="NotchAgent — Fuel gauge for Claude Code and Codex, in your Mac's notch">
+<meta name="twitter:title" content="NotchAgent — Claude Code &amp; Codex Usage Tracker for Mac">
 <meta name="twitter:description" content="How much Claude Code and Codex is left, live in your Mac's notch. Free. No account. No telemetry.">
 <meta name="twitter:image" content="https://notchagent.app/img/notch-compact.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,11 +27,13 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "@id": "https://notchagent.app/#app",
   "name": "NotchAgent",
   "description": "Fuel gauge for Claude Code and Codex, in your Mac's notch. Native Swift, local-first, no account, no telemetry.",
   "operatingSystem": "macOS 14+",
   "applicationCategory": "DeveloperApplication",
-  "url": "https://notchagent.app/producthunt",
+  "url": "https://notchagent.app/",
+  "sameAs": ["https://github.com/luisroquette-labs/notchagent", "https://apps.apple.com/us/app/notchagent/id6817046228"],
   "downloadUrl": "https://apps.apple.com/us/app/notchagent/id6817046228",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
 }
@@ -60,7 +65,7 @@
   <section class="hero ph" id="top">
     <div class="wrap">
       <p class="eyebrow">Claude Code and Codex</p>
-      <h1>Fuel gauge for Claude Code and Codex, in your Mac's notch</h1>
+      <h1>Track Claude Code and Codex usage limits in your MacBook notch</h1>
       <p class="sub">Percent left in the 5-hour and weekly windows, a burn projection (“runs out 16:40”), and alerts that escalate at 25, 15, 10, and 5%. Native Swift. Local-first. No account. No telemetry.</p>
       <div class="ctas">
         <a class="cta primary" href="https://apps.apple.com/us/app/notchagent/id6817046228">Download on the Mac App Store</a>
@@ -190,6 +195,7 @@ brew install --cask --no-quarantine luisroquette-labs/tap/notchagent</pre>
     <div class="wrap">
       <p class="eyebrow">FAQ</p>
       <h2>Before you install.</h2>
+      <p><a href="/guides/claude-code-codex-usage-limits-mac">How to check Claude Code and Codex usage limits on a Mac</a></p>
       <details open>
         <summary>Is it free?</summary>
         <p>Yes. The Mac App Store edition, the Homebrew cask, and the GitHub Release are free.</p>
@@ -243,6 +249,7 @@ brew install --cask --no-quarantine luisroquette-labs/tap/notchagent</pre>
       <a href="https://github.com/luisroquette-labs/notchagent/releases/download/v3.7.1/NotchAgent-3.7.1.dmg">DMG 3.7.1</a>
       <a href="https://apps.apple.com/us/app/notchagent/id6817046228">Mac App Store</a>
       <a href="https://notchagent.app/privacy">Privacy</a>
+      <a href="/" lang="pt-BR" hreflang="pt-BR">Português</a>
     </nav>
   </div>
 </footer>

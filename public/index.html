@@ -305,15 +305,14 @@ gtag('config', 'G-VBME8D3TJP');
   </section>
 </main>
 
-<div id="gate" class="gate" hidden>
-  <div class="gate-backdrop" data-gate-close></div>
-  <div class="gate-card" role="dialog" aria-modal="true" aria-label="Baixar o NotchAgent">
-    <button type="button" class="gate-x" data-gate-close aria-label="Fechar">✕</button>
-    <p class="gate-title">Falta só um passo pra baixar</p>
+<dialog id="gate" class="gate" aria-labelledby="gate-title">
+  <div class="gate-card">
+    <button type="button" class="gate-x" data-gate-close aria-label="Fechar" autofocus>✕</button>
+    <p id="gate-title" class="gate-title">Falta só um passo pra baixar</p>
     <p class="gate-sub">Deixe seu contato e o download abre em seguida.</p>
     <iframe id="gate-iframe" class="cfgauss-form" title="Formulário rápido da CF Gauss" data-src="https://cfgauss.com.br/embed/f/ce7b3221-bb79-4737-9863-e1e3a9d690ba"></iframe>
   </div>
-</div>
+</dialog>
 
 <footer>
   <div class="wrap">

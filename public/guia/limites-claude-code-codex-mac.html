@@ -14,8 +14,29 @@
 <meta property="og:title" content="Como Ver os Limites do Claude Code e do Codex no Mac">
 <meta property="og:description" content="Confira a cota restante e os horários de renovação no terminal ou acompanhe os dois no notch do Mac.">
 <meta property="og:url" content="https://notchagent.app/guia/limites-claude-code-codex-mac">
-<meta property="og:image" content="https://notchagent.app/img/notch-compact.png">
+<meta property="og:image" content="https://notchagent.app/img/now-cards.png">
 <link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Como consultar os limites do Claude Code e do Codex no Mac",
+  "description": "Confira a cota restante e o horário de renovação do Claude Code e do Codex no Mac.",
+  "mainEntityOfPage": "https://notchagent.app/guia/limites-claude-code-codex-mac",
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-12-06",
+  "author": {
+    "@type": "Organization",
+    "name": "Rocket Labs",
+    "url": "https://github.com/luisroquette-labs"
+  },
+  "image": "https://notchagent.app/img/now-cards.png",
+  "citation": [
+    "https://support.claude.com/en/articles/14553413-claude-code-cheatsheet",
+    "https://learn.chatgpt.com/docs/developer-commands?surface=cli"
+  ]
+}
+</script>
 </head>
 <body>
 <header class="topbar">
@@ -35,17 +56,22 @@
       <dt>Claude Code</dt>
       <dd>Abra o <code>claude</code> e digite <code>/usage</code>. Confira as janelas de uso do seu plano. Você também pode abrir Configurações → Uso na mesma conta. <a href="https://claude.ai/settings/usage">Painel de uso do Claude</a> · <a href="https://support.claude.com/en/articles/14553413-claude-code-cheatsheet">Referência de comandos do Claude Code</a></dd>
       <dt>OpenAI Codex</dt>
-      <dd>Abra o <code>codex</code> e digite <code>/status</code> no terminal interativo para ver o estado da sessão. Para conferir a cota da sua conta do ChatGPT e o horário de renovação, abra o <a href="https://chatgpt.com/codex/settings/usage">painel de uso do Codex</a>.</dd>
+      <dd>Abra o <code>codex</code> e digite <code>/status</code> no terminal interativo para ver o estado da sessão. Para conferir a cota da sua conta do ChatGPT e o horário de renovação, abra o <a href="https://chatgpt.com/codex/settings/usage">painel de uso do Codex</a>. Veja a <a href="https://learn.chatgpt.com/docs/developer-commands?surface=cli">referência oficial de comandos do Codex</a>.</dd>
     </dl>
 
     <h2>Como acompanhar as duas cotas enquanto trabalha</h2>
     <p>O NotchAgent é um app gratuito e de código aberto para macOS. Na visualização compacta, o Claude Code fica à esquerda e o Codex à direita. Abra o painel para ver o tempo até a renovação de cada janela disponível. Os alertas de cota baixa ajudam a decidir se vale iniciar uma tarefa longa ou esperar a renovação.</p>
-    <img src="/img/notch-compact.png" alt="Medidores de cota do Claude Code e do Codex nos dois lados do notch do MacBook." loading="lazy" width="1038" height="78" decoding="async">
+    <img src="/img/now-cards.png" alt="Painel do NotchAgent com cotas e horários de renovação do Claude Code e do Codex." loading="lazy" width="900" height="738" decoding="async">
     <p>O app roda em Macs com Apple Silicon e macOS 14 ou posterior. Em telas sem notch, o medidor aparece numa barra flutuante.</p>
     <p><a class="cta primary" href="/pt-br">Conheça o NotchAgent para Mac</a></p>
 
     <h2>Qual limite olhar antes de iniciar uma tarefa longa?</h2>
-    <p>Confira o percentual restante e o horário de renovação de cada janela disponível. A cota semanal pode acabar antes da cota de uma sessão. A cota da assinatura, a janela de contexto da conversa e a cobrança pela API medem coisas diferentes. Se alguma janela não aparecer, consulte os limites que o provedor informa para o seu plano.</p>
+    <p>Comece pela janela com menor cota disponível. A cota semanal pode acabar antes da cota de uma sessão.</p>
+    <ol>
+      <li>Confira quanto resta e quando renova cada janela que o seu plano mostra.</li>
+      <li>Se a janela de sessão não estiver visível, consulte o painel oficial de uso da mesma conta. Confira as outras janelas antes de começar.</li>
+      <li>Use a cota da assinatura para decidir se pode iniciar a tarefa. Use a janela de contexto para decidir se precisa abrir outra conversa e o painel da API para conferir custos por consumo.</li>
+    </ol>
 
     <h2>Por que o terminal e o medidor mostram números diferentes?</h2>
     <p>Confira se os dois mostram a mesma conta, a mesma janela e a mesma unidade. Se o terminal mostra 75% usados e o medidor mostra 25% restantes na mesma janela, as duas leituras batem. Se a diferença persistir, compare os horários de renovação e atualize o medidor antes de iniciar outra tarefa longa.</p>

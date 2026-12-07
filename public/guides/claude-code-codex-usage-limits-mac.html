@@ -71,11 +71,17 @@
     <p><a class="cta primary" href="/#download">See NotchAgent installation options</a></p>
 
     <h2>Which limit should you check before a long run?</h2>
-    <p>Check the time and percentage for each available window. A weekly limit can run out before a session limit. Subscription quota, the conversation’s context window, and API billing measure different things. If a window doesn’t appear, check the limits your provider reports for your plan.</p>
+    <p>Check the most constrained window first. A weekly limit can run out before a session limit.</p>
+    <ol>
+      <li>Check the percentage remaining and reset time for every window your plan shows.</li>
+      <li>If a session window is missing, compare with the official usage dashboard for the same account. Check any other reported windows before starting.</li>
+      <li>Use subscription quota to decide whether to start the task. Use context size to decide whether to start a new conversation and API billing to track pay-as-you-go costs.</li>
+    </ol>
 
     <h2>Why do the terminal and the tracker show different numbers?</h2>
     <p>Check that both show the same account, quota window and unit. If the terminal shows 75% used and the tracker shows 25% remaining for the same window, the readings agree. If they still differ, compare the reset timestamps and refresh the tracker before starting another long task.</p>
     <p>In the Mac App Store edition, Claude Code’s status line needs to record an updated reading after a response. Codex quota data is refreshed from local session records when new data is available. If a reading is missing, check the selected folders first. <a href="/en/support#missing-quota">Troubleshoot missing quota readings</a></p>
+    <p><a href="/guides/codex-usage-tracker-mac">Set up the Codex usage tracker on a Mac</a></p>
     <p><a href="/guides/best-claude-code-codex-usage-trackers-mac">Compare three free Claude Code and Codex quota trackers for Mac</a></p>
   </article>
 </main>

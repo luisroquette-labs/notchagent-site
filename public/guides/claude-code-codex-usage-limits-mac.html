@@ -14,8 +14,34 @@
 <meta property="og:title" content="How to Check Claude Code and Codex Usage Limits on Mac">
 <meta property="og:description" content="Find your remaining quota and reset times in each CLI or monitor both in your MacBook notch.">
 <meta property="og:url" content="https://notchagent.app/guides/claude-code-codex-usage-limits-mac">
-<meta property="og:image" content="https://notchagent.app/img/notch-compact.png">
+<meta property="og:image" content="https://notchagent.app/img/now-cards.png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="738">
+<meta property="og:image:alt" content="NotchAgent panel showing Claude Code and Codex quota and reset times">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to check Claude Code and Codex usage limits on a Mac",
+  "description": "Check Claude Code and Codex usage limits in the terminal or online, and see how to monitor both on macOS.",
+  "mainEntityOfPage": "https://notchagent.app/guides/claude-code-codex-usage-limits-mac",
+  "inLanguage": "en",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "author": {
+    "@type": "Organization",
+    "name": "Rocket Labs",
+    "url": "https://github.com/luisroquette-labs"
+  },
+  "image": "https://notchagent.app/img/now-cards.png",
+  "citation": [
+    "https://support.claude.com/en/articles/14553413-claude-code-cheatsheet",
+    "https://learn.chatgpt.com/docs/developer-commands?surface=cli"
+  ]
+}
+</script>
 </head>
 <body>
 <header class="topbar">
@@ -35,21 +61,21 @@
       <dt>Claude Code</dt>
       <dd>Start <code>claude</code> and enter <code>/usage</code>. Check the usage windows your plan reports. You can also open Settings → Usage with the same account. <a href="https://claude.ai/settings/usage">Claude usage dashboard</a> · <a href="https://support.claude.com/en/articles/14553413-claude-code-cheatsheet">Claude Code command reference</a></dd>
       <dt>OpenAI Codex</dt>
-      <dd>Enter <code>/status</code> in the interactive <code>codex</code> session to see its current status. For your ChatGPT account’s allowance and reset time, open the <a href="https://chatgpt.com/codex/settings/usage">Codex usage dashboard</a>.</dd>
+      <dd>Enter <code>/status</code> in the interactive <code>codex</code> session to check local usage and limits. For your ChatGPT account’s allowance and reset time, open the <a href="https://chatgpt.com/codex/settings/usage">Codex usage dashboard</a>. See the <a href="https://learn.chatgpt.com/docs/developer-commands?surface=cli">official Codex command reference</a>.</dd>
     </dl>
 
     <h2>Keep both limits visible while you work</h2>
     <p>NotchAgent is a free, open-source macOS app. Its compact view puts Claude Code on the left and Codex on the right. Expand it to see the reset countdown for each available window. Low-quota alerts help you decide whether to start a long run or wait for the reset.</p>
-    <img src="/img/notch-compact.png" alt="NotchAgent showing the Claude Code and Codex quota gauges on either side of the MacBook notch." loading="lazy" width="1038" height="78" decoding="async">
+    <img src="/img/now-cards.png" alt="NotchAgent’s expanded quota panel showing remaining Claude Code and Codex usage with reset countdowns." loading="lazy" width="900" height="738" decoding="async">
     <p>It runs on Apple silicon with macOS 14 or later. On displays without a notch, the gauge appears as a floating pill.</p>
-    <p><a class="cta primary" href="/">See NotchAgent and installation options</a></p>
+    <p><a class="cta primary" href="/#download">See NotchAgent installation options</a></p>
 
     <h2>Which limit should you check before a long run?</h2>
     <p>Check the time and percentage for each available window. A weekly limit can run out before a session limit. Subscription quota, the conversation’s context window, and API billing measure different things. If a window doesn’t appear, check the limits your provider reports for your plan.</p>
 
     <h2>Why do the terminal and the tracker show different numbers?</h2>
     <p>Check that both show the same account, quota window and unit. If the terminal shows 75% used and the tracker shows 25% remaining for the same window, the readings agree. If they still differ, compare the reset timestamps and refresh the tracker before starting another long task.</p>
-    <p>In the Mac App Store edition, Claude Code’s status line needs to record an updated reading after a response. Codex quota data is refreshed from local session records when new data is available. If a reading is missing, check the selected folders first. <a href="/en/support">NotchAgent support</a></p>
+    <p>In the Mac App Store edition, Claude Code’s status line needs to record an updated reading after a response. Codex quota data is refreshed from local session records when new data is available. If a reading is missing, check the selected folders first. <a href="/en/support#missing-quota">Troubleshoot missing quota readings</a></p>
     <p><a href="/guides/best-claude-code-codex-usage-trackers-mac">Compare three free Claude Code and Codex quota trackers for Mac</a></p>
   </article>
 </main>

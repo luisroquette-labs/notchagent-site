@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code &amp; Codex Quota Alerts and Burn Rate on Mac</title>
+<meta name="description" content="See how fast your Claude Code and Codex quotas are falling, estimate when they run out, and set low-quota alerts with NotchAgent on macOS.">
+<link rel="canonical" href="https://notchagent.app/guides/claude-code-codex-usage-alerts-mac">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Code &amp; Codex Quota Alerts and Burn Rate on Mac">
+<meta property="og:description" content="See how fast your Claude Code and Codex quotas are falling, estimate when they run out, and set low-quota alerts with NotchAgent on macOS.">
+<meta property="og:url" content="https://notchagent.app/guides/claude-code-codex-usage-alerts-mac">
+<meta property="og:image" content="https://notchagent.app/img/burn-5h-exhausted.png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="724">
+<meta property="og:image:alt" content="NotchAgent Burn view showing an exhausted five-hour quota window">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Claude Code & Codex Quota Alerts and Burn Rate on Mac",
+  "description": "See how fast your Claude Code and Codex quotas are falling, estimate when they run out, and set low-quota alerts with NotchAgent on macOS.",
+  "mainEntityOfPage": "https://notchagent.app/guides/claude-code-codex-usage-alerts-mac",
+  "inLanguage": "en",
+  "datePublished": "2026-12-07",
+  "author": {
+    "@type": "Organization",
+    "name": "Rocket Labs",
+    "url": "https://github.com/luisroquette-labs"
+  },
+  "about": {
+    "@id": "https://notchagent.app/#app"
+  },
+  "image": "https://notchagent.app/img/burn-5h-exhausted.png",
+  "citation": [
+    "https://github.com/luisroquette-labs/notchagent/blob/v3.7.1/Sources/NotchAgent/Core/Services/BurnRate.swift",
+    "https://github.com/luisroquette-labs/notchagent/blob/v3.7.1/Sources/NotchAgent/Core/Services/ThresholdAlerts.swift",
+    "https://code.claude.com/docs/en/statusline",
+    "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+  ]
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <nav class="wrap" aria-label="Guide navigation">
+    <a class="brand" href="/">NotchAgent</a>
+    <a href="/en/support">Support</a>
+  </nav>
+</header>
+<main class="wrap quota-guide">
+  <article>
+    <h1>Claude Code &amp; Codex Quota Alerts and Burn Rate on Mac</h1>
+    <p>NotchAgent can warn you before a reported Claude Code or Codex quota window runs out. The <strong>Burn</strong> view estimates how long your quota will last at your recent pace, and quota milestones can trigger macOS notifications when the percentage remaining drops. NotchAgent is free and open source for Apple silicon Macs running macOS 14 or later.</p>
+    <p>By <a href="https://github.com/luisroquette-labs">Rocket Labs</a>, the makers of NotchAgent. Published <time datetime="2026-12-07">December 7, 2026</time>.</p>
+
+    <h2>How do you read a quota burn-rate projection?</h2>
+    <p>Open NotchAgent and switch to <strong>Burn</strong>. The solid line shows recent quota observations. The dotted line estimates future usage at the observed rate. Compare the projected exhaustion time with the provider’s reset time for that same quota window.</p>
+    <p>For example, if usage rises from 20% to 40% in 30 minutes, the pace is 40 percentage points per hour. At 14:30, the remaining 60% would last about 90 minutes at that rate. If the reset is at 17:00, the example predicts exhaustion around 16:00. A faster or slower workload changes the estimate.</p>
+    <figure>
+      <img src="/img/burn-5h-exhausted.png" alt="NotchAgent Burn view showing an exhausted five-hour quota window" loading="lazy" width="900" height="724" decoding="async">
+      <figcaption>When a window is exhausted, the Burn view shows that state instead of projecting further usage for the window.</figcaption>
+    </figure>
+
+    <h2>How do you get warned before hitting a limit?</h2>
+    <ol>
+      <li>Open NotchAgent Settings and look for <strong>Alerts</strong> and <strong>Quota milestones</strong>.</li>
+      <li>Choose a percentage remaining. A 25% milestone means the app can alert when a reading reaches 25% remaining or less.</li>
+      <li>Allow notifications for NotchAgent in macOS if you want a system notification. If a reading crosses several milestones in one update, NotchAgent selects the deepest new crossing.</li>
+    </ol>
+    <figure>
+      <img src="/img/alert-almost-empty.png" alt="NotchAgent quota alert showing 4 percent remaining" loading="lazy" width="1318" height="837" decoding="async">
+      <figcaption>A low-quota alert can surface the remaining allowance while you work.</figcaption>
+    </figure>
+
+    <h2>Why might the projection or alert be missing?</h2>
+    <p>The projection needs recent observations for the same window. A new session or a stale local record can leave the app waiting for data. Verify the available windows in <a href="https://claude.ai/settings/usage">Claude usage</a> or <a href="https://chatgpt.com/codex/settings/usage">Codex usage</a>. In the Mac App Store edition, Claude Code needs its local status-line export and Codex uses local session records.</p>
+    <p>See the <a href="/guides/claude-code-usage-tracker-mac">Claude Code setup</a> and the <a href="/guides/codex-usage-tracker-mac">Codex setup</a> for missing readings. The released source documents the <a href="https://github.com/luisroquette-labs/notchagent/blob/v3.7.1/Sources/NotchAgent/Core/Services/BurnRate.swift">projection calculation</a> and <a href="https://github.com/luisroquette-labs/notchagent/blob/v3.7.1/Sources/NotchAgent/Core/Services/ThresholdAlerts.swift">alert thresholds</a>.</p>
+    <p><a class="cta primary" href="/#download">Get NotchAgent for Mac</a></p>
+  </article>
+</main>
+</body>
+</html>

@@ -4,5 +4,12 @@
     "api/**/*.ts": { "maxDuration": 10 }
   },
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/producthunt",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
 }

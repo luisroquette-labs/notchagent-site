@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex Usage Tracker for Mac — Quota and Reset Times</title>
+<meta name="description" content="See your remaining OpenAI Codex quota and reset times in your MacBook notch. Learn how NotchAgent reads local sessions and checks available limits.">
+<link rel="canonical" href="https://notchagent.app/guides/codex-usage-tracker-mac">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Codex Usage Tracker for Mac — Quota and Reset Times">
+<meta property="og:description" content="See Codex quota and reset times in your MacBook notch and check where each number comes from.">
+<meta property="og:url" content="https://notchagent.app/guides/codex-usage-tracker-mac">
+<meta property="og:image" content="https://notchagent.app/img/now-cards.png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="738">
+<meta property="og:image:alt" content="NotchAgent quota panel with Codex usage and reset countdowns">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Codex usage tracker for Mac",
+  "description": "Track Codex quota and reset times on macOS and learn how to verify where your readings come from.",
+  "mainEntityOfPage": "https://notchagent.app/guides/codex-usage-tracker-mac",
+  "inLanguage": "en",
+  "datePublished": "2026-12-06",
+  "author": {
+    "@type": "Organization",
+    "name": "Rocket Labs",
+    "url": "https://github.com/luisroquette-labs"
+  },
+  "about": { "@id": "https://notchagent.app/#app" },
+  "image": "https://notchagent.app/img/now-cards.png",
+  "citation": [
+    "https://learn.chatgpt.com/docs/developer-commands?surface=cli",
+    "https://github.com/luisroquette-labs/notchagent/blob/v3.7.1/Sources/NotchAgent/Features/Providers/Codex/CodexProvider.swift"
+  ]
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <nav class="wrap" aria-label="Guide navigation">
+    <a class="brand" href="/">NotchAgent</a>
+    <a href="/en/support">Support</a>
+  </nav>
+</header>
+<main class="wrap quota-guide">
+  <article>
+    <h1>Codex usage tracker for Mac</h1>
+    <p>NotchAgent is a free, open-source Mac app that shows your remaining OpenAI Codex quota and reset countdown in the MacBook notch. It runs on Apple silicon with macOS 14 or later and shows a floating gauge on displays without a notch.</p>
+    <p>By <a href="https://github.com/luisroquette-labs">Rocket Labs</a>, the makers of NotchAgent. Published <time datetime="2026-12-06">December 6, 2026</time>.</p>
+    <p><a class="cta primary" href="/#download">Get NotchAgent for Mac</a></p>
+
+    <h2>How do you see your Codex usage on a Mac?</h2>
+    <p>For a one-time check, open an interactive Codex CLI session and run <code>/status</code>. For your ChatGPT account’s allowance, sign in to the <a href="https://chatgpt.com/codex/settings/usage">Codex usage dashboard</a>. If you want the remaining allowance visible during work, open the Codex card in NotchAgent.</p>
+    <img src="/img/now-cards.png" alt="Expanded NotchAgent panel showing Codex usage and reset countdowns" loading="lazy" width="900" height="738" decoding="async">
+
+    <h2>Which version should you install?</h2>
+    <dl>
+      <dt>Mac App Store</dt>
+      <dd>Choose this version if you want Apple-managed updates and run Codex locally. Give NotchAgent access to the folder that contains your session records, usually <code>~/.codex/sessions</code>. Then run a local Codex session to generate a new reading.</dd>
+      <dt>GitHub DMG or Homebrew</dt>
+      <dd>The direct build can also query the authenticated local Codex app server with a standard installation. It can fall back to local session records when that source is unavailable.</dd>
+      <dt>Cloud-only Codex</dt>
+      <dd>Open the Codex usage dashboard directly. Sandbox access to a local session folder will only provide local session records.</dd>
+    </dl>
+
+    <h2>What if a quota or reset time is missing?</h2>
+    <p>Check the usage dashboard for your plan first. NotchAgent shows the quota windows its data source reports. Once a local reading’s reset time has passed, the app discards that window and waits for a fresh reading. Run a new local Codex session and compare the reset time with the dashboard.</p>
+    <p>Match the account and the time window before comparing percentages. For the same window, 75% used is 25% remaining. The CLI’s conversation context, subscription quota and API billing measure different things.</p>
+    <p>See the <a href="https://learn.chatgpt.com/docs/developer-commands?surface=cli">OpenAI Codex CLI command reference</a> and the <a href="https://github.com/luisroquette-labs/notchagent/blob/v3.7.1/Sources/NotchAgent/Features/Providers/Codex/CodexProvider.swift">NotchAgent source for Codex readings</a>.</p>
+
+    <p><a href="/en/support#missing-quota">Troubleshoot missing quota readings</a> · <a href="/guides/claude-code-codex-usage-limits-mac">Check Codex and Claude Code together</a> · <a href="/guides/best-claude-code-codex-usage-trackers-mac">Compare Mac quota trackers</a></p>
+  </article>
+</main>
+<footer>
+  <div class="wrap"><span>Published by NotchAgent. Independent of OpenAI.</span></div>
+</footer>
+</body>
+</html>

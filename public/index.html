@@ -14,11 +14,14 @@
 <meta property="og:title" content="NotchAgent — Claude Code &amp; Codex Usage Tracker for Mac">
 <meta property="og:description" content="See the percentage remaining, reset times, and low-quota alerts for the windows Claude Code and Codex report. Free and open source for macOS.">
 <meta property="og:url" content="https://notchagent.app/">
-<meta property="og:image" content="https://notchagent.app/img/notch-compact.png">
+<meta property="og:image" content="https://notchagent.app/img/now-cards.png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="738">
+<meta property="og:image:alt" content="NotchAgent panel showing Claude Code and Codex quota and reset times">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NotchAgent — Claude Code &amp; Codex Usage Tracker for Mac">
 <meta name="twitter:description" content="How much Claude Code and Codex is left, live in your Mac's notch. Free. No account. No telemetry.">
-<meta name="twitter:image" content="https://notchagent.app/img/notch-compact.png">
+<meta name="twitter:image" content="https://notchagent.app/img/now-cards.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -40,7 +43,7 @@
   "@type": "SoftwareApplication",
   "@id": "https://notchagent.app/#app",
   "name": "NotchAgent",
-  "description": "Fuel gauge for Claude Code and Codex, in your Mac's notch. Native Swift, local-first, no account, no telemetry.",
+  "description": "Free, open-source macOS app that shows remaining Claude Code and Codex subscription quota and reset times in the MacBook notch.",
   "operatingSystem": "macOS 14+",
   "applicationCategory": "DeveloperApplication",
   "url": "https://notchagent.app/",
@@ -49,7 +52,11 @@
     "name": "Rocket Labs",
     "url": "https://github.com/luisroquette-labs"
   },
-  "sameAs": ["https://github.com/luisroquette-labs/notchagent", "https://apps.apple.com/us/app/notchagent/id6817046228"],
+  "sameAs": [
+    "https://github.com/luisroquette-labs/notchagent",
+    "https://apps.apple.com/us/app/notchagent/id6817046228",
+    "https://www.producthunt.com/products/notchagent"
+  ],
   "downloadUrl": "https://apps.apple.com/us/app/notchagent/id6817046228",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
 }
@@ -85,7 +92,7 @@
       <div class="specstrip" aria-label="Quick facts">
         <span>Free</span><span>macOS 14+</span><span>Apple silicon</span><span>Local-first</span><span>No account</span>
       </div>
-      <p class="affiliate">Not affiliated with Anthropic or OpenAI.</p>
+      <p class="affiliate"><a href="/guides/claude-code-codex-usage-limits-mac">Check your usage limits in the terminal</a></p>
     </div>
   </section>
 
@@ -93,8 +100,8 @@
     <div class="wrap split">
       <div>
         <p class="eyebrow">The notch</p>
-        <h2>The number you already look up, where your eyes already are.</h2>
-        <p class="lede">Claude on the left wing, Codex on the right. The percent left is colored by state, and the micro-gauge drains like a fuel tank. Hover to expand. Click to pin. Side-scroll the trackpad to change pages. Esc closes.</p>
+        <h2>How does NotchAgent show your remaining quota?</h2>
+        <p class="lede">The compact gauge shows Claude Code on the left and Codex on the right. Hover over the notch to see your remaining percentage and reset countdown for each available window. Click to pin the panel, scroll sideways to switch views, or press Escape to close it.</p>
       </div>
       <div class="gif-frame">
         <img src="/img/notch-compact.png" alt="Compact notch bar: Claude on the left wing, Codex on the right, each with percent left" width="1038" height="78">
@@ -105,7 +112,7 @@
   <section class="pillars reveal">
     <div class="wrap">
       <p class="eyebrow">What it shows</p>
-      <h2>One glance. The questions that used to wait for an error.</h2>
+      <h2>What can you see in the expanded panel?</h2>
       <div class="pillar-grid">
         <div class="pillar">
           <p class="page">Now</p>
@@ -138,11 +145,11 @@
   <section class="como reveal">
     <div class="wrap">
       <p class="eyebrow">Alerts and API spend</p>
-      <h2>It taps you before the window hits zero.</h2>
+      <h2>How do alerts and usage data work?</h2>
       <div class="steps">
-        <div class="step"><p class="n">25 / 15 / 10 / 5%</p><h3>Escalating alerts</h3><p>An animated notch takeover that gets more severe as the window runs out, plus a matching system notification. One trigger per threshold per window, re-armed on reset.</p></div>
+        <div class="step"><h3>Low-quota alerts</h3><p>Choose alert thresholds in Settings. The notch and a macOS notification can warn you when a quota window reaches a threshold. Alerts reset when the quota window resets.</p></div>
         <div class="step"><p class="n">10 providers</p><h3>API spend and balance</h3><p>Spend, balance, and plan stay separate across Anthropic, OpenAI, DeepSeek, OpenRouter, Google, xAI, ElevenLabs, Firecrawl, twitterapi.io, and X. Every number shows its source.</p></div>
-        <div class="step"><p class="n">On device</p><h3>The source of the number</h3><p>Claude percentages come from Anthropic’s rate-limit headers. Codex percentages come from OpenAI’s authenticated local app server. Missing windows are not invented.</p></div>
+        <div class="step"><h3>Where your quota comes from</h3><p>The App Store edition reads Claude Code’s status line and Codex’s local session records. The direct edition can also check Anthropic’s rate-limit headers and the authenticated local Codex app server. <a href="/en/support">Set up quota monitoring</a>.</p></div>
       </div>
       <div class="video-frame">
         <img src="/img/alert-almost-empty.png" alt="Low-fuel alert: 4 percent left on the 5-hour window, almost empty" loading="lazy" width="1318" height="837" decoding="async">
@@ -153,7 +160,7 @@
   <section class="baixar reveal" id="download">
     <div class="wrap">
       <p class="eyebrow">Download</p>
-      <h2>Free. Direct. No form before the file.</h2>
+      <h2>How do you install NotchAgent on a Mac?</h2>
       <p class="lede">Three ways onto the Mac. The App Store build is sandboxed and updated by Apple. The Homebrew cask and the GitHub Release are the notarized direct download.</p>
       <div class="dl-grid">
         <div class="dl">
@@ -204,9 +211,9 @@ brew install --cask luisroquette-labs/tap/notchagent</pre>
   <section class="specs reveal faq" id="faq">
     <div class="wrap">
       <p class="eyebrow">FAQ</p>
-      <h2>Before you install.</h2>
+      <h2>Frequently asked questions</h2>
       <p><a href="/guides/claude-code-codex-usage-limits-mac">How to check Claude Code and Codex usage limits on a Mac</a></p>
-      <p><a href="/guides/best-claude-code-codex-usage-trackers-mac">Compare Mac quota trackers</a></p>
+      <p><a href="/guides/best-claude-code-codex-usage-trackers-mac">Compare Claude Code and Codex usage trackers for Mac</a></p>
       <details>
         <summary>What languages does NotchAgent support?</summary>
         <p>The macOS app supports English and Brazilian Portuguese. New installs follow your Mac’s preferred language, with English as the fallback outside Portuguese. You can choose a language in Settings.</p>
@@ -236,8 +243,8 @@ brew install --cask luisroquette-labs/tap/notchagent</pre>
         <p>The App Store build is sandboxed and updated by Apple. Homebrew and GitHub Releases are the notarized direct build, updated with Sparkle. Both are the same product.</p>
       </details>
       <details>
-        <summary>Does it work with the 5-hour limit removed?</summary>
-        <p>When Anthropic’s probe reports a weekly window and no 5-hour window, the card says there is no 5-hour session limit on that plan and the weekly window becomes the headline. It does not draw a 5-hour gauge for a limit that is gone.</p>
+        <summary>What if the five-hour quota is missing?</summary>
+        <p>The available windows depend on your plan and the data your provider reports. If a five-hour reading is missing, check your provider’s usage dashboard. If the dashboard shows a window that NotchAgent doesn’t, <a href="/en/support#missing-quota">check the app’s quota sources</a>.</p>
       </details>
     </div>
   </section>

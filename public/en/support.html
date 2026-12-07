@@ -30,8 +30,16 @@
       <h2>Why does the app ask for access to folders?</h2>
       <p>Choose only the agent folders you want to monitor. The app saves read-only access to the selected folders. If you enable Claude Code quota export, setup updates its status-line setting and asks before replacing one you already use. You can revoke saved folder access in Settings.</p>
 
-      <h2>What if the panel or quota is missing?</h2>
-      <p>Open NotchAgent from the menu bar and check that its notch overlay is enabled. On a Mac without a notch, the overlay appears as a floating pill. For missing quotas, check that you selected the correct Claude Code or Codex folder. Run a Claude Code prompt to let its status line write a new quota reading. The App Store edition uses local session files for Codex, so use the official dashboard for cloud usage. <a href="/guides/claude-code-codex-usage-limits-mac">Guide to checking your quotas</a></p>
+      <h2>Why is the notch panel missing?</h2>
+      <p>Open NotchAgent from the menu bar and check that the notch overlay is enabled. On a display without a notch, look for a floating pill.</p>
+
+      <h2 id="missing-quota">What if Claude Code or Codex quota is missing?</h2>
+      <p>Check folder access in NotchAgent Settings, then follow the steps for the tool you use.</p>
+      <ul>
+        <li><strong>Claude Code.</strong> Enable quota export in NotchAgent’s Claude Code setup. Run a Claude Code prompt and wait for a response so the status line can write a fresh reading. Compare it with <a href="https://claude.ai/settings/usage">Claude’s usage dashboard</a>.</li>
+        <li><strong>Codex.</strong> The App Store edition reads local session records. Confirm you selected the folder for the Codex installation you use and run a local session. For cloud usage or account limits, open the <a href="https://chatgpt.com/codex/settings/usage">official Codex usage dashboard</a>.</li>
+      </ul>
+      <p><a href="/guides/claude-code-codex-usage-limits-mac">Check quotas and reset times in the terminal</a></p>
 
       <div class="legal-card">
         <h2>Contact the developer</h2>

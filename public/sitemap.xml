@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://notchagent.app/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://notchagent.app/privacy</loc>
@@ -13,8 +13,8 @@
     <lastmod>2026-10-14</lastmod>
   </url>
   <url>
-    <loc>https://notchagent.app/producthunt</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://notchagent.app/pt-br</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://notchagent.app/guides/claude-code-codex-usage-limits-mac</loc>
@@ -27,5 +27,13 @@
   <url>
     <loc>https://notchagent.app/guides/best-claude-code-codex-usage-trackers-mac</loc>
     <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://notchagent.app/en/support</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://notchagent.app/en/privacy</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>

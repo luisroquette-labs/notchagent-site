@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { describe, it, expect } from 'vitest'
 
-const html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8')
+const html = readFileSync(new URL('../public/pt-br.html', import.meta.url), 'utf8')
 
 describe('REGRESSÃO A2: hero video pausável', () => {
   const heroVideo = html.match(/<video[^>]*id="hero-video"[^>]*>/i)?.[0] ?? ''

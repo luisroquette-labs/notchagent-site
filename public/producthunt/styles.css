@@ -35,6 +35,7 @@ a{color:var(--lilac)}
 .brand-word{height:22px;width:auto;display:block}
 .brand .fw{font-family:var(--font-mono);font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px;letter-spacing:.08em}
 .topbar .buy{display:inline-block;font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;text-decoration:none;color:var(--ink);background:var(--coral);border-radius:6px;padding:8px 14px;font-weight:500}
+.topbar .site-nav{display:flex;align-items:center;gap:12px;font-size:13px}
 .topbar .buy:hover{background:#FF7D6B}
 @media (max-width:419px){
   .topbar .wrap{padding-top:10px;padding-bottom:10px}

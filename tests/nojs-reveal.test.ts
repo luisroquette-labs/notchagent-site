@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs'
 import { describe, it, expect } from 'vitest'
 
-const PAGE = 'public/index.html'
+const PAGE = 'public/pt-br.html'
 const CSS = 'public/styles.css'
 const html = existsSync(PAGE) ? readFileSync(PAGE, 'utf8') : ''
 const css = existsSync(CSS) ? readFileSync(CSS, 'utf8') : ''

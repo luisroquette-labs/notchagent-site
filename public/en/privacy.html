@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — NotchAgent for macOS</title>
+  <meta name="description" content="How NotchAgent for macOS processes local usage data, handles permissions, and connects to optional services.">
+  <link rel="canonical" href="https://notchagent.app/en/privacy">
+  <link rel="alternate" hreflang="en" href="https://notchagent.app/en/privacy">
+  <link rel="alternate" hreflang="pt-BR" href="https://notchagent.app/privacy">
+  <link rel="alternate" hreflang="x-default" href="https://notchagent.app/en/privacy">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="wrap" aria-label="Site navigation">
+      <a class="brand" href="/"><img src="/img/wordmark-branco.png" alt="NotchAgent" class="brand-word" width="1258" height="136"></a>
+      <a class="buy" href="/en/support">Support</a>
+    </nav>
+  </header>
+  <main class="legal-page">
+    <article class="wrap legal-copy">
+      <h1>Privacy Policy</h1>
+      <p class="legal-meta">NotchAgent for macOS · effective October 14, 2026</p>
+      <p>NotchAgent processes usage data on your Mac. It requires no NotchAgent account and sends no app telemetry, session content, credentials, or usage metrics to the developer.</p>
+
+      <h2>Data processed on your Mac</h2>
+      <p>The app processes settings, usage history, cost estimates, diagnostics, and files in folders you select. Saved folder access for monitoring is read-only and uses macOS permissions. If you configure account credentials, the app stores them in the macOS Keychain.</p>
+      <p>If you enable Claude Code quota export during setup, NotchAgent updates <code>settings.json</code> in the <code>.claude</code> folder you select. This adds a status line that writes the official quota to <code>.notchagent-quota.json</code> in the same folder. NotchAgent preserves other settings and asks before replacing an existing status line. It reads the quota file locally.</p>
+
+      <h2>Optional connections</h2>
+      <p>When you enable an online feature, the app can connect directly to the corresponding service.</p>
+      <ul>
+        <li>Open-Meteo and ipwho.is for weather and approximate location based on your IP address</li>
+        <li>Banco Central do Brasil for the PTAX exchange rate</li>
+        <li>Anthropic and OpenAI to check status or limits for configured accounts</li>
+        <li>A NotchAgent Desk you select, over your local network or USB</li>
+      </ul>
+      <p>Weather is off by default in the Mac App Store edition. That edition does not send alerts via Resend or run the paid Anthropic quota probe.</p>
+
+      <h2>Retention and deletion</h2>
+      <p>The developer keeps no copy of data the app processes. You can revoke folder access, remove accounts in Settings, or uninstall the app and remove its macOS container to delete local data. Revoking access stops NotchAgent from reading the folder. The Claude Code status-line configuration and quota file remain in the folder until you remove them.</p>
+
+      <h2>Third-party services</h2>
+      <p>The policies of each service apply to those optional requests. NotchAgent is an independent app with no affiliation with Anthropic or OpenAI.</p>
+
+      <div class="legal-card">
+        <h2>Contact</h2>
+        <p>Luis Fernando Roquette · <a href="mailto:lfrprojects.ai@gmail.com">lfrprojects.ai@gmail.com</a></p>
+      </div>
+      <p><a href="/privacy" lang="pt-BR" hreflang="pt-BR">Política de privacidade em português</a></p>
+    </article>
+  </main>
+</body>
+</html>

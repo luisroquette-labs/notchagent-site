@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code Usage Tracker for Mac — Quota and Reset Times</title>
+<meta name="description" content="Track Claude Code quota in your MacBook notch. Set up the status line on macOS, check reset times, and troubleshoot missing limits.">
+<link rel="canonical" href="https://notchagent.app/guides/claude-code-usage-tracker-mac">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Code Usage Tracker for Mac — Quota and Reset Times">
+<meta property="og:description" content="See Claude Code quota and reset times in your MacBook notch, with setup steps for the Mac App Store edition.">
+<meta property="og:url" content="https://notchagent.app/guides/claude-code-usage-tracker-mac">
+<meta property="og:image" content="https://notchagent.app/img/now-cards.png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="738">
+<meta property="og:image:alt" content="NotchAgent quota panel with Claude Code usage and reset countdowns">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Claude Code Usage Tracker for Mac",
+  "description": "Monitor Claude Code quota in the MacBook notch and set up the local status-line export.",
+  "mainEntityOfPage": "https://notchagent.app/guides/claude-code-usage-tracker-mac",
+  "inLanguage": "en",
+  "datePublished": "2026-12-07",
+  "author": {
+    "@type": "Organization",
+    "name": "Rocket Labs",
+    "url": "https://github.com/luisroquette-labs"
+  },
+  "about": {
+    "@id": "https://notchagent.app/#app"
+  },
+  "image": "https://notchagent.app/img/now-cards.png",
+  "citation": [
+    "https://code.claude.com/docs/en/statusline",
+    "https://github.com/luisroquette-labs/notchagent/blob/v3.7.1/Sources/NotchAgent/Features/Settings/ClaudeStatuslineSetup.swift"
+  ]
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <nav class="wrap" aria-label="Guide navigation">
+    <a class="brand" href="/">NotchAgent</a>
+    <a href="/en/support">Support</a>
+  </nav>
+</header>
+<main class="wrap quota-guide">
+  <article>
+    <h1>Claude Code usage tracker for Mac</h1>
+    <p>NotchAgent is a free, open-source app that shows your remaining Claude Code quota and reset countdown in the MacBook notch. It runs on Apple silicon with macOS 14 or later. If your display has no notch, the app uses a floating gauge.</p>
+    <p>By <a href="https://github.com/luisroquette-labs">Rocket Labs</a>, the makers of NotchAgent. Published <time datetime="2026-12-07">December 7, 2026</time>.</p>
+    <p><a class="cta primary" href="/#download">Get NotchAgent for Mac</a></p>
+
+    <h2>How do you check Claude Code usage?</h2>
+    <p>For a one-time check, type <code>/usage</code> in interactive Claude Code or open <a href="https://claude.ai/settings/usage">Claude’s usage dashboard</a> with the same account. To keep your quota visible while you work, open the Claude Code card in NotchAgent and look for the percentage remaining and reset countdown.</p>
+    <figure>
+      <img src="/img/now-cards.png" alt="Expanded NotchAgent panel showing Claude Code and Codex usage and reset countdowns" loading="lazy" width="900" height="738" decoding="async">
+      <figcaption>NotchAgent shows Claude Code and Codex in the same panel when both are connected.</figcaption>
+    </figure>
+
+    <h2>How do you connect the Mac App Store edition?</h2>
+    <ol>
+      <li>Open NotchAgent Settings and choose <strong>Connect</strong> for Claude Code. Select your <code>~/.claude</code> folder.</li>
+      <li>Enable quota export. If you already use a custom Claude Code status line, review the replacement prompt before accepting. Setup changes the status-line setting and preserves the other settings in the file.</li>
+      <li>Run a Claude Code prompt and wait for a reply. If Claude Code includes quota data in the status-line update, NotchAgent reads that local export.</li>
+    </ol>
+    <p>The App Store edition uses the local status-line export. The direct download can also use an optional Anthropic quota check that makes a one-token request. See the <a href="https://code.claude.com/docs/en/statusline">Claude Code status-line documentation</a> and <a href="https://github.com/luisroquette-labs/notchagent/blob/v3.7.1/Sources/NotchAgent/Features/Settings/ClaudeStatuslineSetup.swift">the NotchAgent export setup code</a>.</p>
+
+    <h2>Why is a Claude Code quota or reset time missing?</h2>
+    <p>Compare the account and window in Claude’s usage dashboard first. If the dashboard has a reading, check the selected folder and confirm that quota export is enabled. Run a fresh Claude Code prompt to update the export. When you compare a used percentage with a remaining percentage, 75% used and 25% remaining describe the same reading for a given window.</p>
+    <p><a href="/en/support#missing-quota">Troubleshoot missing quota readings</a> · <a href="/guides/codex-usage-tracker-mac">Set up Codex usage tracking</a> · <a href="/guides/claude-code-codex-usage-limits-mac">Check both tools in the terminal</a></p>
+  </article>
+</main>
+<footer>
+  <div class="wrap"><span>Published by NotchAgent. Independent of Anthropic.</span></div>
+</footer>
+</body>
+</html>

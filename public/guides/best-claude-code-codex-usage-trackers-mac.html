@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude Code &amp; Codex Usage Trackers for Mac Compared</title>
-<meta name="description" content="Compare three free, open-source Mac apps for Claude Code and Codex quotas. See where each shows your limits, which Macs it supports, and how to check the readings.">
+<meta name="description" content="Compare three open-source Mac apps for Claude Code and Codex quotas by display, system requirements and quota data source.">
 <link rel="canonical" href="https://notchagent.app/guides/best-claude-code-codex-usage-trackers-mac">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta property="og:type" content="article">
@@ -69,6 +69,16 @@
       </table>
     </div>
     <p>We checked public documentation for Claude Code and Codex support, display placement, macOS requirements and quota information. We report documented features. The comparison includes no timings or reliability measurements.</p>
+
+    <h2>Where do the quota readings come from?</h2>
+    <dl>
+      <dt>CodexBar</dt>
+      <dd>The provider documentation describes OAuth or a local CLI for Codex. For Claude, it describes OAuth, browser cookies and a CLI fallback. <a href="https://github.com/steipete/CodexBar">CodexBar provider documentation</a></dd>
+      <dt>NotchAgent</dt>
+      <dd>The App Store edition reads Claude Code’s status-line export and local Codex sessions. The direct edition can also check Anthropic’s rate-limit headers and the authenticated Codex app server. <a href="/guides/codex-usage-tracker-mac">NotchAgent Codex setup</a></dd>
+      <dt>Notchmeter</dt>
+      <dd>Its documentation identifies which readings come from provider data and which are estimates, such as calculating the API list-price cost of local Claude sessions. <a href="https://www.notchmeter.com/usage-trackers/">Notchmeter usage tracker documentation</a></dd>
+    </dl>
 
     <h2>Do you need an app for a one-time quota check?</h2>
     <p>You can see plan usage on demand with <code>/usage</code> inside Claude Code and <code>/status</code> in the interactive Codex CLI. A desktop tracker helps when you switch between the two during the day or want the time until reset visible while working. <a href="/guides/claude-code-codex-usage-limits-mac">Check your limits in the terminal</a></p>
